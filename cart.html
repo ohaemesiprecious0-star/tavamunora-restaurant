@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Your Cart | TAVAMUNORA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="announcement">
+        GOOD FOOD. GOOD PEOPLE. ONE LOVE.
+    </div>
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            TAVAMUNORA
+            <span>RESTAURANT & KITCHEN</span>
+        </a>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" id="primary-nav">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="index.html#story">Our Story</a>
+            <a href="index.html#contact">Contact</a>
+
+            <a href="cart.html" class="order-button">
+                View My Cart
+            </a>
+        </nav>
+
+    </header>
+
+    <main class="cart-page">
+
+        <section class="cart-heading">
+            <p class="section-label">YOUR FOOD SELECTION</p>
+            <h1>My Shopping Cart</h1>
+            <p>Review your favourite meals before checkout.</p>
+        </section>
+
+        <section class="cart-container">
+
+            <div class="cart-items" id="cart-items">
+
+                <!-- Cart items will appear here -->
+
+            </div>
+
+            <div class="cart-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong id="cart-subtotal">₦0</strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Delivery Fee</span>
+                    <strong>Calculated at checkout</strong>
+                </div>
+
+                <div class="summary-total">
+                    <span>Total</span>
+                    <strong id="cart-total">₦0</strong>
+                </div>
+
+                <button class="checkout-button" id="checkout-button">
+                    Proceed to Checkout
+                </button>
+
+                <a href="menu.html" class="continue-shopping">
+                    Continue Shopping
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-brand">
+            <h2>TAVAMUNORA</h2>
+            <p>Many Roots. One Table. One Love.</p>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 TAVAMUNORA. All rights reserved.
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="ordering.js"></script>
+
+</body>
+
+</html>

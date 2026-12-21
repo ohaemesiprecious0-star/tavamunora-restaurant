@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | TAVAMUNORA</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="announcement">
+        GOOD FOOD. GOOD PEOPLE. ONE LOVE.
+    </div>
+
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            TAVAMUNORA
+            <span>RESTAURANT & KITCHEN</span>
+        </a>
+
+        <nav class="navigation">
+            <a href="index.html">Home</a>
+            <a href="menu.html">Our Menu</a>
+            <a href="cart.html">My Cart</a>
+        </nav>
+
+    </header>
+
+    <main class="checkout-page">
+
+        <section class="checkout-heading">
+            <p class="section-label">ALMOST THERE</p>
+            <h1>Complete Your Order</h1>
+            <p>Please provide your details and select your preferred payment method.</p>
+        </section>
+
+        <div class="checkout-layout">
+
+            <form id="checkout-form">
+
+                <section class="checkout-card">
+
+                    <h2>Customer Information</h2>
+
+                    <label for="customer-name">Full Name</label>
+                    <input type="text" id="customer-name" name="customerName" placeholder="Enter your full name" required>
+
+                    <label for="customer-phone">Phone Number</label>
+                    <input type="tel" id="customer-phone" name="customerPhone" placeholder="Enter your phone number" required>
+
+                    <label for="customer-email">Email Address</label>
+                    <input type="email" id="customer-email" name="customerEmail" placeholder="Enter your email address" required>
+
+                    <label for="delivery-address">Delivery Address</label>
+                    <textarea id="delivery-address" name="deliveryAddress" rows="4" placeholder="Enter your complete delivery address" required></textarea>
+
+                </section>
+
+                <section class="checkout-card">
+
+                    <h2>Payment Method</h2>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="card" required>
+                        <span>
+                            <strong>Debit / ATM Card</strong>
+                            <small>Pay securely online (demo only).</small>
+                        </span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="transfer">
+                        <span>
+                            <strong>Bank Transfer</strong>
+                            <small>Transfer before delivery (demo only).</small>
+                        </span>
+                    </label>
+
+                    <label class="payment-option">
+                        <input type="radio" name="payment" value="delivery">
+                        <span>
+                            <strong>Payment on Delivery</strong>
+                            <small>Pay when your order arrives (demo only).</small>
+                        </span>
+                    </label>
+
+                </section>
+
+                <p class="demo-notice">
+                    This is a portfolio demonstration. No real payment will be collected.
+                </p>
+
+                <button type="submit" class="place-order-button">
+                    Confirm My Order
+                </button>
+
+            </form>
+
+            <aside class="checkout-card order-review">
+
+                <h2>Your Order</h2>
+
+                <div id="checkout-items"></div>
+
+                <div class="checkout-total">
+                    <span>Order Total</span>
+                    <strong id="checkout-total">₦0</strong>
+                </div>
+
+                <a href="cart.html" class="back-to-cart">
+                    Edit My Cart
+                </a>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-brand">
+            <h2>TAVAMUNORA</h2>
+            <p>Many Roots. One Table. One Love.</p>
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 TAVAMUNORA. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="ordering.js"></script>
+
+</body>
+</html>
